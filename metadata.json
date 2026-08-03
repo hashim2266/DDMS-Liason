@@ -1,0 +1,6 @@
+{
+  "name": "DDMS & MyGovUC Email & Action Note Assistant",
+  "description": "Smart productivity tool for civil servants to extract email addresses from MyGovUC, generate standard Minit Tindakan action notes, and quickly transfer recipient data into DDMS with one-click copy tools and floating helper mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+@keyframes flagWave {
+  0% {
+    transform: skewY(0deg) translateY(0px) scale(1);
+  }
+  25% {
+    transform: skewY(2deg) translateY(-3px) scale(1.02);
+  }
+  50% {
+    transform: skewY(-2deg) translateY(2px) scale(0.98);
+  }
+  75% {
+    transform: skewY(1.5deg) translateY(-2px) scale(1.01);
+  }
+  100% {
+    transform: skewY(0deg) translateY(0px) scale(1);
+  }
+}
+
+@keyframes windFlow {
+  0% {
+    transform: translateX(-100%) translateY(0);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.7;
+  }
+  70% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateX(200%) translateY(-15px);
+    opacity: 0;
+  }
+}
+
+@keyframes leafSway {
+  0%, 100% {
+    transform: rotate(0deg) translateY(0);
+  }
+  25% {
+    transform: rotate(6deg) translateY(-2px);
+  }
+  50% {
+    transform: rotate(-4deg) translateY(1px);
+  }
+  75% {
+    transform: rotate(3deg) translateY(-1px);
+  }
+}
+
+@keyframes particleFloat {
+  0% {
+    transform: translateY(0px) translateX(0px);
+    opacity: 0.2;
+  }
+  50% {
+    transform: translateY(-20px) translateX(10px);
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateY(-40px) translateX(-5px);
+    opacity: 0;
+  }
+}
+
+.animate-flag-wave {
+  animation: flagWave 4s ease-in-out infinite;
+  transform-origin: left center;
+}
+
+@keyframes flagWaveFull {
+  0% {
+    transform: perspective(800px) rotateY(-3deg) rotateX(1.5deg) skewY(1deg) scale(1.02);
+  }
+  25% {
+    transform: perspective(800px) rotateY(4deg) rotateX(-2deg) skewY(-1.5deg) scale(1.05);
+  }
+  50% {
+    transform: perspective(800px) rotateY(-4deg) rotateX(2deg) skewY(2deg) scale(1.01);
+  }
+  75% {
+    transform: perspective(800px) rotateY(3deg) rotateX(-1deg) skewY(-1deg) scale(1.04);
+  }
+  100% {
+    transform: perspective(800px) rotateY(-3deg) rotateX(1.5deg) skewY(1deg) scale(1.02);
+  }
+}
+
+.animate-flag-full {
+  animation: flagWaveFull 6s ease-in-out infinite;
+  transform-origin: center center;
+}
+
+.animate-wind-1 {
+  animation: windFlow 6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.animate-wind-2 {
+  animation: windFlow 8s cubic-bezier(0.4, 0, 0.2, 1) infinite 2.5s;
+}
+
+.animate-wind-3 {
+  animation: windFlow 5s cubic-bezier(0.4, 0, 0.2, 1) infinite 4s;
+}
+
+.animate-leaf-sway-1 {
+  animation: leafSway 5s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+.animate-leaf-sway-2 {
+  animation: leafSway 7s ease-in-out infinite 1.5s;
+  transform-origin: bottom center;
+}
+
+.animate-particle-1 {
+  animation: particleFloat 4s ease-out infinite;
+}
+
+.animate-particle-2 {
+  animation: particleFloat 6s ease-out infinite 1.8s;
+}
+
+.animate-particle-3 {
+  animation: particleFloat 5s ease-out infinite 3.2s;
+}
